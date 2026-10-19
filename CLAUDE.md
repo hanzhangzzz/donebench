@@ -50,8 +50,8 @@
 
 | 编号 | 当前 `runners.yaml` 档案 |
 |------|--------------------------|
-| 0 | `minimax-m3` |
-| 1 | `deepseek-v4-flash-vision-exp` |
+| 0 | `minimax-m3.1-flash` |
+| 1 | `deepseek-v4.1-flash-1017` |
 | 2 | `glm-5.3-official` |
 | 3 | `kimi-k3` |
 | 4 | `glm-5.2` |
@@ -64,7 +64,8 @@
 编号 2/4/6 走智谱官方直连；`glm-5.3` 走 ai-keeping 中转（背后同为官方 glm-5.3）。
 档案标签 = 该编号当前实际启动的模型，本机 config.env 换模型时两边同步改名（旧标签重跑会静默落到别的模型上）。
 `runners.yaml` 用 `c` 类档案引用这些编号（如 `glm-5.3-flash → config: 6`）。`minimax-m3-c0-direct`
-是复用 lane 0 配置的 `command` runner，不改变 `minimax-m3` 的 Agent 路径语义。各编号对应的端点、凭证和
+是旧 MiniMax-M3 的 `command` runner；lane 0 已换为 M3.1-Flash，该旧档案不能用于重跑 M3。
+本轮两个新模型档案均用 `--setting-sources project` 隔离全局指令，推理档位沿用 lane 配置。各编号对应的端点、凭证和
 本机搭建都在 `c` 切换器的 config.env 里，属本机环境，不在本仓库记录（编号 8 还需本机额外服务，跨机不可移植）。
 
 ## .claude/skills/session-to-eval/（从 session 蒸馏 case 的可移植 skill）
