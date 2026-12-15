@@ -38,7 +38,7 @@ from .showcase_svg import render_showcase
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "docs"
-REPO_URL = "https://github.com/huajuan404/donebench"
+REPO_URL = "https://github.com/hanzhangzzz/donebench"
 PREVIEW_SUFFIXES = {".svg", ".html", ".htm"}
 CLASS_LABELS = {"coding": "编码", "reasoning": "推理", "tool-using": "工具调用", "writing": "写作"}
 

@@ -26,7 +26,7 @@
 `runner` 就是 [runners.yaml](runners.yaml) 中一个有名字的启动配置，可换成你本机可用的条目。
 
 ```bash
-git clone https://github.com/huajuan404/donebench.git
+git clone https://github.com/hanzhangzzz/donebench.git
 cd donebench
 python3 -m venv .venv
 source .venv/bin/activate
